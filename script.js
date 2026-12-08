@@ -45,7 +45,8 @@ filteredReports.forEach(function(report) {
 
         const statusLabel = document.createElement("label");
         statusLabel.textContent = "Status: ";
-        statusLabel.className = "status-label";
+      statusLabel.className = "status-label " + report.status.toLowerCase().replace(" ", "-");
+statusLabel.textContent = "Status: " + report.status;
         const status = document.createElement("select");
 
         ["Pending", "In Progress", "Resolved"].forEach(function(value) {

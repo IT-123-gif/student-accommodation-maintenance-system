@@ -68,6 +68,7 @@ function displayReports() {
 
             saveReports();
             displayReports();
+            updateDashboard();
         });
 
         card.appendChild(details);

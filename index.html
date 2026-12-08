@@ -60,7 +60,15 @@
 
         <section class="card">
             <h2>Maintenance Reports</h2>
-            <div id="reportsList"></div>
+        <label for="statusFilter">Filter reports:</label>
+<select id="statusFilter">
+    <option value="All">All Reports</option>
+    <option value="Pending">Pending</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Resolved">Resolved</option>
+</select>
+
+<div id="reportsList"></div>
         </section>
     </main>
 

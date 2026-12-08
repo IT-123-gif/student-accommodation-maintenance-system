@@ -102,3 +102,40 @@ button:hover {
     font-size: 16px;
     margin: 15px;
 }
+/* Dashboard summary cards */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.summary-card {
+    background: linear-gradient(135deg, #ffffff, #f3e8ff);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+}
+
+.summary-card h3 {
+    color: #7c3aed;
+    font-size: 16px;
+}
+
+.summary-card p {
+    color: #db2777;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px 0 0;
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

@@ -1,6 +1,7 @@
 
 const form = document.getElementById("maintenanceForm");
 const reportsList = document.getElementById("reportsList");
+const statusFilter = document.getElementById("statusFilter");
 function updateDashboard() {
     document.getElementById("totalReports").textContent = reports.length;
 

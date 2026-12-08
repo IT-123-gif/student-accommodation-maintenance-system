@@ -150,3 +150,24 @@ button:hover {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+.status-label {
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.status-label.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-label.in-progress {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.status-label.resolved {
+    background: #d4edda;
+    color: #155724;
+}

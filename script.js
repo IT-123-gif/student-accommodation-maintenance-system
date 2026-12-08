@@ -28,7 +28,12 @@ function displayReports() {
         return;
     }
 
-    reports.forEach(function(report) {
+   const filterValue = statusFilter.value;
+const filteredReports = reports.filter(report =>
+    filterValue === "All" || report.status === filterValue
+);
+
+filteredReports.forEach(function(report) {
         const card = document.createElement("div");
         card.className = "report-card";
 

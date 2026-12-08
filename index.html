@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Deadline Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Deadline Tracker</h1>
+    <p>Manage your assignments and deadlines easily.</p>
+    <div class="container">
+    <h2>Add a New Assignment</h2>
+
+    <input type="text" id="assignmentName" placeholder="Enter assignment name">
+
+    <input type="date" id="deadline">
+
+    <select id="priority">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+    </select>
+
+    <button onclick="addAssignment()">Add Assignment</button>
+    <button onclick="clearAllAssignments()">Clear All</button>
+</div>
+<div class="assignment-list">
+    <h2>My Assignments</h2>
+    <input type="text" id="searchAssignment" placeholder="Search assignment name...">
+    <p id="noResults" style="display:none;">No assignments found.</p>
+    <div class="dashboard assignment-stats"></div>
+    <div class="stat-card">Total: <span id="totalCount">0</span></div>
+    <div class="stat-card">Completed: <span id="completedCount">0</span></div>
+    <div class="stat-card">Pending: <span id="pendingCount">0</span></div>
+    <div class="stat-card">Overdue: <span id="overdueCount">0</span></div>
+</div>
+    <select id="priorityFilter" onchange="filterAssignments()">
+    <option value="All">All Priorities</option>
+    <option value="High">High</option>
+    <option value="Medium">Medium</option>
+    <option value="Low">Low</option>
+</select>
+    <button id="sortDeadline">Sort by Deadline</button>
+    <button id="toggleCompleted">Hide Completed</button>
+    <ul id="assignmentList"></ul>
+    <input type="text" id="searchAssignment" placeholder="Search assignments...">
+    <button id="clearSearch">Clear Search</button>
+<button id="editAssignmentBtn" style="display:none;">Save Edit</button>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
+

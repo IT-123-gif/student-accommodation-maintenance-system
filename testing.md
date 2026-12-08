@@ -6,7 +6,7 @@ The Student Accommodation Maintenance System was tested manually using a web bro
 
 ## 2. Test Cases
 
-| Test ID | Test Description | Expected Result | Actual Result | Status |
+| Test ID | Test Description | Expected Result | Report disappeared after refresh | Fail |
 |---|---|---|---|---|
 | TC01 | Submit a maintenance report with all fields completed | Report appears in the reports section | Report appeared | Pass |
 | TC02 | Submit a report without completing required fields | Browser prevents submission | Browser displayed a required-field message | Pass |

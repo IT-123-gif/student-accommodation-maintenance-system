@@ -54,6 +54,7 @@ function displayReports() {
         status.addEventListener("change", function() {
             report.status = status.value;
             saveReports();
+            updateDashboard();
         });
 
         statusLabel.appendChild(status);

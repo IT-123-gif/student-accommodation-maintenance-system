@@ -1,7 +1,18 @@
 
 const form = document.getElementById("maintenanceForm");
 const reportsList = document.getElementById("reportsList");
+function updateDashboard() {
+    document.getElementById("totalReports").textContent = reports.length;
 
+    document.getElementById("pendingReports").textContent =
+        reports.filter(report => report.status === "Pending").length;
+
+    document.getElementById("progressReports").textContent =
+        reports.filter(report => report.status === "In Progress").length;
+
+    document.getElementById("resolvedReports").textContent =
+        reports.filter(report => report.status === "Resolved").length;
+}
 let reports = JSON.parse(localStorage.getItem("maintenanceReports")) || [];
 
 function saveReports() {

@@ -92,7 +92,7 @@ form.addEventListener("submit", function(event) {
     reports.push(report);
     saveReports();
     displayReports();
-
+    updateDashboard();
     form.reset();
 });
 

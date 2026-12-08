@@ -133,7 +133,18 @@ button:hover {
     font-weight: bold;
     margin: 10px 0 0;
 }
+/* Colourful maintenance status labels */
+.report-card label {
+    font-weight: bold;
+}
 
+.report-card select {
+    padding: 8px;
+    border-radius: 8px;
+    border: 2px solid #8b5cf6;
+    font-weight: bold;
+    cursor: pointer;
+}
 @media (max-width: 600px) {
     .dashboard {
         grid-template-columns: repeat(2, 1fr);

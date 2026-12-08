@@ -98,3 +98,4 @@ form.addEventListener("submit", function(event) {
 });
 
 displayReports();
+updateDashboard();
